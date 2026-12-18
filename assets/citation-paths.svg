@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="154" viewBox="0 0 590 154">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto">
+      <path fill="#3566ac" d="M0 0 10 5 0 10 2 5Z"/>
+    </marker>
+    <g id="chain">
+      <g stroke="#3566ac" stroke-width="2" fill="#eaf3ff">
+        <circle r="19" fill="#235ab2"/><circle cx="78" r="19"/><circle cx="156" r="19"/><circle cx="234" r="19" fill="#fff2cf" stroke="#b47723"/>
+      </g>
+      <text y="6.5" fill="#fff">D</text><text x="78" y="6.5">C</text><text x="156" y="6.5">B</text><text x="234" y="6.5" fill="#784710">A</text>
+    </g>
+  </defs>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="20" text-anchor="middle" fill="#153b74">
+    <g transform="translate(24 77)">
+      <use href="#chain"/>
+      <g fill="none" stroke="#3566ac" stroke-width="2.2" marker-end="url(#arrow)">
+        <path d="M22 0H54"/><path d="M100 0H132"/><path d="M178 0H210"/>
+      </g>
+    </g>
+    <path d="M296 25V129" stroke="#dce4ef" stroke-width="1.5"/>
+    <g transform="translate(355 77)">
+      <g fill="none" stroke="#3566ac" stroke-width="2.2" marker-end="url(#arrow)">
+        <path d="M38 0H162"/><path d="M38-50 162-8"/><path d="M38 50 162 8"/>
+      </g>
+      <g stroke="#3566ac" stroke-width="2" fill="#eaf3ff">
+        <circle cx="16" cy="-54" r="19"/><circle cx="16" cy="54" r="19"/>
+        <circle cx="16" r="19" fill="#235ab2"/><circle cx="186" r="19" fill="#fff2cf" stroke="#b47723"/>
+      </g>
+      <text x="16" y="6.5" fill="#fff">D</text><text x="16" y="-47.5">C</text><text x="16" y="60.5">B</text><text x="186" y="6.5" fill="#784710">A</text>
+    </g>
+  </g>
+</svg>

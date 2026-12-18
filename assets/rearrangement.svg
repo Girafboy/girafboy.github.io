@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="218" viewBox="0 0 530 218" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="19" fill="#173d7c" text-anchor="middle">
+  <!-- The same four congruent triangles tile the shaded portions of each square. -->
+  <g transform="translate(37 29)">
+    <g stroke="#2a5b9d" stroke-width="1.6" stroke-linejoin="round">
+      <rect width="160" height="160" fill="#fff6de"/>
+      <path d="M0 0H64L0 96Z" fill="#dcecff"/>
+      <path d="M160 0V64L64 0Z" fill="#accdfa"/>
+      <path d="M160 160H96L160 64Z" fill="#c6dfff"/>
+      <path d="M0 160V96L96 160Z" fill="#89b6f2"/>
+      <path d="M58 9 67 15 73 6" fill="none" stroke-width="1.2"/>
+    </g>
+    <text x="32" y="-9">a</text><text x="112" y="-9">b</text>
+    <text x="-14" y="54">b</text><text x="-14" y="134">a</text>
+    <text x="22" y="48">c</text>
+    <text x="80" y="88" font-size="29">c²</text>
+  </g>
+  <g stroke="#204c90" stroke-width="2.8" stroke-linecap="round">
+    <path d="M251 103H279M251 115H279"/>
+  </g>
+  <g transform="translate(333 29)">
+    <g stroke="#2a5b9d" stroke-width="1.6" stroke-linejoin="round">
+      <rect width="160" height="160" fill="#fff6de"/>
+      <path d="M0 64H64L0 160Z" fill="#dcecff"/>
+      <path d="M160 0V64L64 0Z" fill="#accdfa"/>
+      <path d="M64 160H0L64 64Z" fill="#c6dfff"/>
+      <path d="M64 64V0L160 64Z" fill="#89b6f2"/>
+    </g>
+    <text x="32" y="-9">a</text><text x="112" y="-9">b</text>
+    <text x="-14" y="38">a</text><text x="-14" y="118">b</text>
+    <text x="32" y="40" font-size="26">a²</text>
+    <text x="112" y="120" font-size="29">b²</text>
+  </g>
+</svg>

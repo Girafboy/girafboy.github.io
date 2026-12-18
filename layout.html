@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- metadata -->
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    if (location.pathname === '/' && location.hash === '#intuition') location.replace('/why-structure/');
+    try {
+      if (localStorage.getItem('language') === 'zh-CN') document.documentElement.lang = 'zh-CN';
+    } catch {}
+  </script>
+  <script src="/site.js?v=15" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="scholar" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zm4 2v6q7 5 14 0v-6M22 10v6"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.55v-2.14c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.95.1-.74.4-1.25.73-1.53-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.13v3.15c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8l-5-5Zm0 0v6h5M9 13h6m-6 4h4"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-13-4 16"/></symbol>
+    <symbol id="cite" viewBox="0 0 24 24"><path d="M4 6h6v6c0 3-2 5-5 6l-1-2c2-1 3-2 3-4H4Zm10 0h6v6c0 3-2 5-5 6l-1-2c2-1 3-2 3-4h-3Z"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  </svg>
+  <a class="skip" href="#content"><span lang="en">Skip to content</span><span lang="zh-CN">跳至正文</span></a>
+  <header>
+    <div class="wrap header-inner">
+      <div class="brand">
+        <a class="home" href="/">
+          <img src="/assets/mark.svg" width="44" height="44" alt="">
+          <span class="motto"><span lang="en">Structure is <em>knowledge</em></span><span lang="zh-CN">结构即<em>知识</em></span></span>
+          <span class="sr-only"><span lang="en">Home</span><span lang="zh-CN">首页</span></span>
+        </a>
+        <button class="motto punctuation" type="button" disabled><em lang="en">.</em><em lang="zh-CN">。</em></button>
+      </div>
+      <nav>
+        <a href="/"><span lang="en">About me</span><span lang="zh-CN">关于我</span></a>
+        <a href="/why-structure/"><span lang="en">Why Structure?</span><span lang="zh-CN">为什么研究结构？</span></a>
+        <a href="/what-is-knowledge/"><span lang="en">What Is Knowledge?</span><span lang="zh-CN">什么是知识？</span></a>
+      </nav>
+      <button id="language" type="button" hidden><svg aria-hidden="true"><use href="#globe"/></svg><span lang="en">中文</span><span lang="zh-CN">EN</span></button>
+    </div>
+  </header>
+  <main class="wrap" id="content" tabindex="-1">
+    <!-- content -->
+  </main>
+  <div class="giraffe-edge" hidden>
+    <button type="button"></button>
+    <span role="status" hidden></span>
+  </div>
+  <!-- alternate -->
+  <footer class="wrap">
+    <figure class="visits">
+      <svg viewBox="0 0 360 172" role="img" aria-labelledby="map-label">
+        <image href="/assets/world.svg" width="360" height="172"/>
+        <!-- visitor-markers -->
+      </svg>
+      <span class="sr-only" id="map-label"><span lang="en">Views by country or region over the past 30 days</span><span lang="zh-CN">近 30 天各国家和地区的浏览量</span></span>
+      <figcaption hidden>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><b id="views"></b> <span lang="en">views</span><span lang="zh-CN">浏览量</span></span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg><b id="readers"></b> <span lang="en">visitors</span><span lang="zh-CN">访客数</span></span>
+      </figcaption>
+    </figure>
+    <a href="#top"><span lang="en">Back to top</span><span lang="zh-CN">回到顶部</span><svg aria-hidden="true"><use href="#up"/></svg></a>
+  </footer>
+  <dialog id="citation" aria-labelledby="citation-title">
+    <h2 id="citation-title">BibTeX</h2>
+    <pre tabindex="0"><code></code></pre>
+    <form method="dialog">
+      <span id="feedback" role="status"></span>
+      <button type="button" id="copy"><span lang="en">Copy</span><span lang="zh-CN">复制</span></button>
+      <button><span lang="en">Close</span><span lang="zh-CN">关闭</span></button>
+    </form>
+  </dialog>
+</body>
+</html>

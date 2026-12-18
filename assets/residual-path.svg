@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="116" viewBox="0 0 600 116">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto">
+      <path fill="#456083" d="M0 0 10 5 0 10 2 5Z"/>
+    </marker>
+    <marker id="shortcut" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path fill="#205ac0" d="M0 0 10 5 0 10 2 5Z"/>
+    </marker>
+    <g id="function">
+      <rect x="-25" y="-23" width="50" height="46" rx="6" fill="#eaf3ff" stroke="#3566ac" stroke-width="2"/>
+      <text y="8">F</text>
+    </g>
+  </defs>
+  <path d="M275 7V109" stroke="#dce4ef" stroke-width="1.5"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="24" text-anchor="middle" fill="#153b74" font-style="italic">
+    <g transform="translate(0 71)">
+      <use href="#function" x="114"/>
+      <g fill="none" stroke="#456083" stroke-width="2.2" marker-end="url(#arrow)">
+        <path d="M39 0H84"/><path d="M144 0H183"/>
+      </g>
+      <text x="21" y="7">x</text><text x="216" y="7">F(x)</text>
+    </g>
+    <g transform="translate(300 71)">
+      <use href="#function" x="99"/>
+      <g fill="none" stroke="#456083" stroke-width="2.2" marker-end="url(#arrow)">
+        <path d="M23 0H69"/><path d="M129 0H149"/><path d="M189 0H210"/>
+      </g>
+      <text x="8" y="7">x</text><text x="256" y="7">F(x) + x</text>
+      <circle cx="169" r="15.5" fill="#fff2cf" stroke="#b47723" stroke-width="1.8"/>
+      <path d="M161 0H177M169-8V8" stroke="#784710" stroke-width="2"/>
+      <circle cx="38" r="4" fill="#205ac0"/>
+      <path d="M38 0V-45Q38-53 46-53H161Q169-53 169-45V-20" fill="none" stroke="#205ac0" stroke-width="2.8" marker-end="url(#shortcut)"/>
+    </g>
+  </g>
+</svg>

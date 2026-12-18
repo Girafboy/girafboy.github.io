@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="paper-scene" viewBox="0 0 1100 300" width="1100" height="300" fill="none" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+  <style>
+    .paper-scene { display:block; width:100%; height:auto; fill:none; stroke:none }
+    .paper-scene .leaf { animation:leaf-flight 5s linear infinite }
+    .paper-scene .leaf.first { animation-delay:-1.05s }
+    .paper-scene .leaf.second { animation-delay:-3.55s }
+    @keyframes leaf-flight {
+      0%   { transform:translate(196px,143px) rotate(64deg) scale(.9,.16);opacity:0 }
+      5%   { transform:translate(220px,126px) rotate(45deg) scale(.92,.45);opacity:1 }
+      13%  { transform:translate(263px,95px) rotate(16deg) scale(.97,.86) }
+      23%  { transform:translate(319px,74px) rotate(-14deg) scale(1,.99) }
+      32%  { transform:translate(371px,69px) rotate(-20deg) scale(1,.93) }
+      42%  { transform:translate(434px,64px) rotate(-8deg) scale(.97,.85) }
+      51%  { transform:translate(490px,59px) rotate(7deg) scale(.98,.93) }
+      56%  { transform:translate(518px,60px) rotate(4deg) }
+      60%  { transform:translate(536px,64px) rotate(0deg) }
+      64%  { transform:translate(537px,71px) }
+      93%  { transform:translate(537px,183px);opacity:1 }
+      100% { transform:translate(537px,201px);opacity:0 }
+    }
+    .paper-scene .roller { animation:turn-teeth 5s linear infinite }
+    .paper-scene .roller.reverse { animation-direction:reverse }
+    @keyframes turn-teeth { to {transform:rotate(360deg)} }
+    .paper-scene .loose-letter {
+      font: 600 30px Georgia, 'Times New Roman', serif;
+      text-anchor: middle;
+      fill: #284e87;
+      transform: var(--pile);
+      animation: spill-letters 5s linear infinite;
+    }
+    .paper-scene .loose-letter:nth-child(3n) { fill: #4873b3 }
+    .paper-scene .loose-letter.letter-C { fill: #ac5506 }
+    .paper-scene .loose-letter.letter-B { fill: #1c53b1 }
+    @keyframes spill-letters {
+      0%,12%,54%,100% { transform:var(--pile); opacity:1 }
+      16% { transform:var(--pile); opacity:0 }
+      17%,20% { transform:translate(662px,167px) rotate(-260deg) scale(.4); opacity:0 }
+      24% { opacity:1 }
+      28.5% { transform:var(--rise) }
+      37% { transform:var(--peak) }
+      45.5% { transform:var(--fall) }
+    }
+    .paper-scene.still .loose-letter {animation:none}
+    .paper-scene[data-motion="paused"] *, .paper-scene.offscreen * {animation-play-state:paused}
+    @media (prefers-reduced-motion:reduce) {
+      .paper-scene:not([data-motion="playing"]) * {animation-play-state:paused}
+    }
+  </style>
+  <defs>
+    <linearGradient id="lib-steel" x2="0" y2="1">
+      <stop stop-color="#f4f9ff"/><stop offset="1" stop-color="#c2d9fb"/>
+    </linearGradient>
+    <linearGradient id="lib-spine" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".24"/><stop offset=".38" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#081d51" stop-opacity=".26"/>
+    </linearGradient>
+    <linearGradient id="lib-paper">
+      <stop stop-color="#fff"/><stop offset=".76" stop-color="#f3f8ff"/><stop offset="1" stop-color="#c6dcfa"/>
+    </linearGradient>
+    <clipPath id="lib-feed"><path d="M0 0H660V120H475L418 198H0Z"/></clipPath>
+    <g id="lib-book" stroke="#173d82" stroke-width="1.6">
+      <path d="M0 0 49-21H225L180 0Z" fill="currentColor"/>
+      <path d="M180 0 225-21V12L180 34Z" fill="#e2eeff"/>
+      <path d="M184 8 218-8M184 13 221-4M190 16 215 4M184 25 219 8" stroke="#94b4dc" stroke-width="1.3"/>
+      <path d="M180 0H4C-9 0-10 34 4 34H180Z" fill="currentColor"/>
+      <path d="M180 0H4C-9 0-10 34 4 34H180Z" fill="url(#lib-spine)"/>
+      <path d="M6 3H177L223-18" stroke="#fff" opacity=".43"/>
+      <path d="M13 2V32M19 2V32M153 2V32M159 2V32" stroke="#f7df99" stroke-width="2.2"/>
+      <path d="M47 14H126M64 21H109" stroke="#fff" stroke-width="2.2" opacity=".85"/>
+      <path d="M180 33 225 12" stroke="currentColor" stroke-width="4"/>
+    </g>
+    <g id="lib-leaf" stroke="#2b5da9" stroke-width="1.8">
+      <path d="M-39-52H24L39-37V52H-39Z" fill="#fff"/>
+      <path d="M24-52V-37H39" fill="#d6e6fe"/>
+      <path d="M-29-37H8" stroke="#173d82" stroke-width="3.5"/>
+      <path d="M-29-27H16M-29 28H27M-29 37H10" stroke="#83a6da" stroke-width="2.5"/>
+      <g fill="#1f4b87" stroke="none" font-family="Georgia,serif" font-size="7" font-weight="600">
+        <text x="-29" y="-10">A SQUARED</text>
+        <text x="-29" y="2">PLUS B SQUARED</text>
+        <text x="-29" y="14" textLength="62" lengthAdjust="spacingAndGlyphs">EQUALS C SQUARED</text>
+      </g>
+    </g>
+    <g id="lib-wheel">
+      <g stroke="#adc9f4" stroke-width="7" stroke-linecap="butt">
+        <path d="M-21 0H21M0-21V21M-14.85-14.85 14.85 14.85M14.85-14.85-14.85 14.85"/>
+      </g>
+      <circle r="16.5" fill="#dceaff" stroke="#83a6dc" stroke-width="2"/>
+      <circle r="10" fill="#5485cd"/><circle r="5.5" fill="#1a3e7d"/>
+      <circle cy="-12" r="2.1" fill="#668fca"/>
+    </g>
+  </defs>
+  <!-- Contact shadows -->
+  <g fill="#e9f1ff">
+    <ellipse cx="156" cy="261" rx="150" ry="14"/>
+    <ellipse cx="544" cy="264" rx="143" ry="13"/>
+    <ellipse cx="885" cy="273" rx="191" ry="9"/>
+  </g>
+  <!-- Three bound volumes and an open geometry book -->
+  <use href="#lib-book" transform="translate(32 226) scale(1.04 1)" color="#2454aa"/>
+  <use href="#lib-book" transform="translate(51 196) scale(.97 .87)" color="#e49044"/>
+  <use href="#lib-book" transform="translate(25 161) scale(1.08 1.02)" color="#327f9c"/>
+  <g stroke="#2455a0" stroke-width="1.8">
+    <path d="M118 162 14 152 45 110 144 121 239 111 215 158 134 170Z" fill="#163f8d"/>
+    <path d="M17 142V150Q74 144 122 164 169 151 211 155L237 118V109Z" fill="#d1e4ff"/>
+    <path d="M17 145Q75 140 122 161 164 146 210 151L236 112" stroke="#7298d3"/>
+    <path d="M122 157Q88 132 16 141L42 96Q101 83 147 112Z" fill="url(#lib-paper)"/>
+    <path d="M122 157Q168 133 210 147L237 102Q180 87 147 112Z" fill="#fff"/>
+    <path d="M123 159Q145 134 178 151L152 151 135 157 128 165Z" fill="#f3b155" stroke="none"/>
+    <path d="M125 158 109 185 105 177 96 179 115 154" fill="#f5b357" stroke="#c37a33"/>
+    <path d="M53 104Q84 98 120 111M49 110Q84 105 121 118M44 117Q81 111 113 122M40 124Q74 118 94 124" stroke="#709ada" stroke-width="2.5"/>
+    <path d="M150 137 178 110 196 132Z" fill="#fce4ad"/>
+    <path d="M173 115 179 120 183 116" stroke-width="1.4"/>
+    <path d="M127 157Q163 126 206 134L230 95Q185 83 151 109" fill="#edf5ff" opacity=".28"/>
+  </g>
+  <path d="M223 113C310 2 401 128 504 73" stroke="#b7d0f4" stroke-dasharray="3 10" stroke-width="2.5"/>
+  <!-- Feed slot and the cutaway machine -->
+  <g id="lib-machine" stroke="#173e80" stroke-width="2">
+    <path d="M450 237V267H475V241M575 242V267H600V237M617 226V249H638V221" fill="#153772"/>
+    <path d="M445 145 608 141 642 124V238L606 259H448Q440 259 440 250V150Z" fill="#83ace8"/>
+    <path d="M438 150H611V250Q611 259 602 259H447Q438 259 438 250Z" fill="url(#lib-steel)"/>
+    <path d="M621 207 635 199M621 214 635 206M621 221 635 213M621 228 635 220" stroke="#3665a9" stroke-width="3"/>
+    <path d="M431 131 464 105Q467 102 472 102H643Q652 102 652 111L651 137 617 161H440Q431 161 431 153Z" fill="#1e4f9f"/>
+    <path d="M433 130 464 105Q467 102 472 102H643Q648 102 650 105L616 130Z" fill="#89b4f5"/>
+    <path d="M472 120 483 111H600L589 120Z" fill="#0d2e62"/>
+    <path d="M619 141 650 118V137L619 158Z" fill="#173f87"/>
+    <path d="M436 131H613Q619 131 619 137V155Q619 161 613 161H440Q430 161 430 151V137Q430 131 436 131Z" fill="#2760b5"/>
+    <path d="M439 134H610" stroke="#6f9feb"/>
+    <circle cx="449" cy="146" r="5" fill="#85ecc5"/>
+    <path d="M465 146H493" stroke="#e1edff" stroke-width="3"/>
+    <path d="M575 142V150M582 142V150M589 142V150M596 142V150M603 142V150" stroke="#123975" stroke-width="3"/>
+    <rect x="459" y="174" width="129" height="69" rx="9" fill="#153a7a"/>
+    <path d="M463 232H584" stroke="#4978ba"/>
+    <path d="M622 160 660 142 678 155 678 172 636 192 622 180Z" fill="#3168b9"/>
+    <path d="M622 160 659 141 678 155 639 174Z" fill="#accaf5"/>
+    <path d="M640 174 678 155V172L640 191Z" fill="#123777"/>
+  </g>
+  <g clip-path="url(#lib-feed)">
+    <g class="leaf first"><use href="#lib-leaf"/></g>
+    <g class="leaf second"><use href="#lib-leaf"/></g>
+  </g>
+  <path d="M472 121H589" stroke="#a7caff" stroke-width="2"/>
+  <g transform="translate(486 207)"><g class="roller"><use href="#lib-wheel"/></g></g>
+  <g transform="translate(524 207) rotate(22.5)"><g class="roller reverse"><use href="#lib-wheel"/></g></g>
+  <g transform="translate(562 207)"><g class="roller"><use href="#lib-wheel"/></g></g>
+  <g><!-- loose-letters --></g>
+</svg>

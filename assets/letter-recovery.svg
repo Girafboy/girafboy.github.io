@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 268" aria-hidden="true">
+  <style>
+    .recovery .restored {
+      text-anchor: middle;
+      font-size: 34px;
+      transform: var(--home);
+      animation: restore-words 12s ease-in-out infinite both;
+    }
+    .recovery .letter-C { font-weight: 700; fill: #ac5506 }
+    .recovery .letter-B { font-weight: 700; fill: #1c53b1 }
+    .recovery .grid-labels { animation: oracle-guides 12s ease-in-out infinite }
+    .recovery .grid-labels text { font: 19px var(--sans); fill: #51617a; text-anchor: middle }
+    .recovery .grid-labels .selected { font-weight: 700; fill: #ac5506 }
+    .recovery .oracle-answer { animation: oracle-guides 12s ease-in-out infinite }
+    .recovery .oracle-answer text { fill: #925515; font-size: 32px }
+    @keyframes restore-words {
+      0%, 7%, 73%, 100% { transform: var(--scatter) }
+      22%, 60% { transform: var(--home) }
+    }
+    @keyframes oracle-guides {
+      0%, 4%, 72%, 100% { opacity: 0 }
+      12%, 60% { opacity: 1 }
+    }
+  </style>
+  <!-- The oracle supplies the position. The letters carry no labels. -->
+  <g transform="translate(272 37)">
+    <path d="M-39 0Q0-40 39 0Q0 40-39 0Z" fill="#eff5ff" stroke="#204d94" stroke-width="2.8"/>
+    <circle r="15" fill="#2355a1"/>
+    <path d="M0-12Q1-2 11 0Q2 1 0 12Q-1 2-11 0Q-2-1 0-12Z" fill="#ffda87"/>
+    <path d="M0-33V-26M-24-27l4 6M24-27l-4 6M0 26v6M-20 21l-4 6M20 21l4 6" stroke="#7198d2" stroke-width="2.5"/>
+  </g>
+  <g class="oracle-answer">
+    <path d="M324 37H350M343 31L350 37L343 43" stroke="#87a6d5" stroke-width="2.5"/>
+    <text x="363" y="47">(3, 8)</text>
+  </g>
+  <g class="grid-labels">
+    <path d="M36 98H643M36 98V251" stroke="#c0d2ed" stroke-width="1.5"/>
+    <text x="55" y="88">1</text><text x="93" y="88">2</text>
+    <text x="131" y="88">3</text><text x="169" y="88">4</text>
+    <text x="207" y="88">5</text><text x="245" y="88">6</text>
+    <text x="283" y="88">7</text>
+    <text class="selected" x="321" y="88">8</text>
+    <text x="359" y="88">9</text>
+    <text x="397" y="88">10</text><text x="435" y="88">11</text>
+    <text x="473" y="88">12</text><text x="511" y="88">13</text>
+    <text x="549" y="88">14</text><text x="587" y="88">15</text>
+    <text x="625" y="88">16</text>
+    <text x="16" y="132">1</text><text x="16" y="183">2</text>
+    <text class="selected" x="16" y="234">3</text>
+    <path d="M321 94v7M32 227h8M307 246h28" stroke="#d18c2e" stroke-width="2.5"/>
+  </g>
+  <g><!-- restored-letters --></g>
+</svg>
